@@ -1,0 +1,27 @@
+{
+  "name": "lunch_order_app",
+  "version": "0.0.0",
+  "private": true,
+  "type": "module",
+  "engines": {
+    "node": "^20.19.0 || >=22.12.0"
+  },
+ "scripts": {
+  "dev": "vite",
+  "build": "vue-tsc --noEmit && vite build",
+  "preview": "vite preview"
+}
+,
+  "dependencies": {
+    "firebase": "^12.6.0",
+    "vue": "^3.5.22"
+  },
+  "devDependencies": {
+    "@types/node": "^24.10.1",
+    "@vitejs/plugin-vue": "^6.0.1",
+    "typescript": "^5.9.3",
+    "vite": "^7.1.11",
+    "vite-plugin-vue-devtools": "^8.0.3",
+    "vue-tsc": "^3.1.4"
+  }
+}
