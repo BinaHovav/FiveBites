@@ -31,5 +31,6 @@ import './App.css';
 import LoginButton from './components/LoginButton/LoginButton.vue';
 import useAuth from "./composables/useAuth";
 
+
 const { isLoggedIn, currentUser, logout } = useAuth();
 </script>
